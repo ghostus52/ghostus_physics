@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ikd loool</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-layer"></div>
+    <div class="bg-overlay"></div>
+
+    <div class="app-container">
+        <div class="card selector-card">
+            <label class="card-label">Выбор формулы nyaa~~</label>
+            <div class="select-wrapper">
+                <div class="select-icon-left">♥</div>
+                <select id="formula-select">
+                </select>
+                <div class="select-arrow">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </div>
+            </div>
+        </div>
+
+        <div class="card calculator-card">
+            <form id="calc-form" class="inputs-grid">
+            </form>
+
+            <button type="submit" form="calc-form" class="glow-button">
+                Рассчитать
+            </button>
+        </div>
+
+        <div id="result-section" class="card result-card hidden">
+            <div class="result-content">
+                <span class="result-label">Результат:</span>
+                <span id="result-value" class="result-number">0</span>
+            </div>
+            <p id="interpretation-text" class="interpretation"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
